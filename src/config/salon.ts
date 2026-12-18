@@ -30,7 +30,7 @@ export const salon = {
   stats: [
     { value: 4, prefix: '', suffix: '', label: 'universos de cuidado' },
     { value: 24, prefix: '', suffix: 'h', label: 'agendamento online' },
-    { value: 2, prefix: '', suffix: '', label: 'espaços: salão + estética' },
+    { value: 6, prefix: '', suffix: '', label: 'dias por semana' },
     { value: 100, prefix: '', suffix: '%', label: 'atendimento personalizado' },
   ],
   heroPhotos: ['/fotos/loiro-iluminado.jpg', '/fotos/unhas-vermelho.jpg', '/fotos/morena-iluminada.jpg'],
@@ -74,10 +74,9 @@ export const salon = {
   keune: {
     title: 'O espaço',
     text:
-      'Um salão pensado para você se sentir em casa: ambiente aconchegante, café e mimos durante o atendimento, e dias especiais com coquetel para as clientes. No mesmo endereço fica a Estética WA, com tratamentos faciais e corporais avançados.',
-    points: ['Ambiente aconchegante e climatizado', 'Coquetel e promoções em datas especiais', 'Estética WA no mesmo endereço'],
+      'Um salão pensado para você se sentir em casa: ambiente aconchegante, café e mimos durante o atendimento, e dias especiais com coquetel para as clientes.',
+    points: ['Ambiente aconchegante e climatizado', 'Coquetel e promoções em datas especiais', 'Equipe de cabelo, unhas e estética do olhar'],
   },
-  partner: { site: 'https://estetica-wa.pages.dev', name: 'Estética WA', instagram: 'esteticawa', text: 'Limpeza de pele, peeling, laser, drenagem e muito mais, no mesmo endereço.' },
   promos: [
     { name: 'Mão', price: 'R$ 40', note: 'a partir de' },
     { name: 'Escova', price: 'R$ 69', note: 'a partir de' },

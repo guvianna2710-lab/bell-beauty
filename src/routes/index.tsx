@@ -101,7 +101,7 @@ function Home() {
             <Reveal delay={400} className="hero-meta">
               {status && <span className={`live ${status.open ? 'on' : ''}`}><i />{status.label}</span>}
               <a href={mapsUrl} target="_blank" rel="noreferrer"><MapPin size={13} /> {salon.address}</a>
-              <span><Star size={13} fill="currentColor" /> Estética WA no mesmo espaço</span>
+              <span><Star size={13} fill="currentColor" /> Cabelo · Unhas · Cílios</span>
             </Reveal>
           </div>
           <div className="hero-visual" aria-hidden>
@@ -207,15 +207,6 @@ function Home() {
               </Reveal>
             ))}
           </div>
-          <Reveal className="partner">
-            <span className="eyebrow">NO MESMO ENDEREÇO</span>
-            <h3>{salon.partner.name}</h3>
-            <p>{salon.partner.text}</p>
-            <div className="row wrap" style={{ justifyContent: 'center' }}>
-              {salon.partner.site && <a href={salon.partner.site} target="_blank" rel="noreferrer" className="btn btn-gold">Visitar o site <ArrowUpRight size={15} /></a>}
-              <a href={`https://instagram.com/${salon.partner.instagram}`} target="_blank" rel="noreferrer" className="btn btn-ghost">@{salon.partner.instagram} <ArrowUpRight size={15} /></a>
-            </div>
-          </Reveal>
         </div>
       </section>
 
