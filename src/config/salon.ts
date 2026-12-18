@@ -84,6 +84,7 @@ export const salon = {
     { name: 'Depilação virilha', price: 'R$ 79', note: 'completa' },
     { name: 'Extensão de cílios', price: 'R$ 140', note: 'a partir de' },
   ],
+  requestsTab: 'Orçamentos',
   testimonialsSource: 'Instagram',
   googleRating: { value: 5, count: 0 },
   testimonials: [] as { name: string; text: string; service: string }[],
