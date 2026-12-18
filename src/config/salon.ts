@@ -77,7 +77,7 @@ export const salon = {
       'Um salão pensado para você se sentir em casa: ambiente aconchegante, café e mimos durante o atendimento, e dias especiais com coquetel para as clientes. No mesmo endereço fica a Estética WA, com tratamentos faciais e corporais avançados.',
     points: ['Ambiente aconchegante e climatizado', 'Coquetel e promoções em datas especiais', 'Estética WA no mesmo endereço'],
   },
-  partner: { name: 'Estética WA', instagram: 'esteticawa', text: 'Limpeza de pele, peeling, laser, drenagem e muito mais, no mesmo endereço.' },
+  partner: { site: '', name: 'Estética WA', instagram: 'esteticawa', text: 'Limpeza de pele, peeling, laser, drenagem e muito mais, no mesmo endereço.' },
   promos: [
     { name: 'Mão', price: 'R$ 40', note: 'a partir de' },
     { name: 'Escova', price: 'R$ 69', note: 'a partir de' },

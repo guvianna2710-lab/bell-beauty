@@ -513,3 +513,15 @@ input[type='date'], input[type='time'] { color-scheme: dark; }
 .partner { margin: 56px auto 0; max-width: 640px; text-align: center; display: grid; gap: 12px; justify-items: center; padding: 36px 24px; border: 1px solid var(--line); border-radius: var(--r); background: linear-gradient(160deg, rgba(64,170,190,.08), rgba(255,255,255,.02)); }
 .partner h3 { font-size: 34px; color: #8fd3de; }
 .partner p { color: var(--muted); }
+
+/* ---------- carrossel: setas e arrastar ---------- */
+.snap-wrap { position: relative; }
+.snap-row { cursor: grab; user-select: none; }
+.snap-row.dragging { cursor: grabbing; scroll-snap-type: none; scroll-behavior: auto; }
+.snap-row.dragging .snap-card { pointer-events: none; }
+.snap-nav { position: absolute; top: calc(50% - 30px); width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; color: var(--gold-l); background: rgba(0,0,0,.55); border: 1px solid var(--line-2); backdrop-filter: blur(8px); z-index: 3; transition: opacity .25s, transform .25s, background .25s; }
+.snap-nav:hover { background: rgba(0,0,0,.8); transform: scale(1.06); }
+.snap-nav:disabled { opacity: 0; pointer-events: none; }
+.snap-nav.prev { left: max(12px, calc((100vw - 1180px) / 2 - 26px)); }
+.snap-nav.next { right: max(12px, calc((100vw - 1180px) / 2 - 26px)); }
+@media (hover: none) { .snap-nav { display: none; } .snap-row { cursor: auto; } }
